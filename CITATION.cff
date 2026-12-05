@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code for: The impact of the Iranian-US war on atmospheric composition over the Persian Gulf"
+version: "1.0.1"
+abstract: >-
+  Analysis and plotting code for the main-text figure and the supplementary
+  figures and tables of "The impact of the Iranian-US war on atmospheric
+  composition over the Persian Gulf". The code grids TROPOMI NO2 and SO2
+  observations, compares TROPOMI and OMI SO2 and NO2 columns over the Persian
+  Gulf and Gulf of Oman with AIS vessel counts, converts columns to emission
+  rates using GEOS-Chem, and quantifies the 2026 anomalies relative to
+  2022-2025.
+authors:
+  - given-names: Jiani
+    family-names: Yang
+    affiliation: "Division of Geological and Planetary Sciences, California Institute of Technology"
+  - given-names: Hung Chih
+    family-names: Wu
+    affiliation: "Division of Geological and Planetary Sciences, California Institute of Technology"
+  - given-names: Haolin
+    family-names: Wang
+    affiliation: "School of GeoSciences, University of Edinburgh"
+  - given-names: Zhaoyi
+    family-names: Shen
+    affiliation: "Division of Geological and Planetary Sciences, California Institute of Technology"
+  - given-names: TingJuan
+    family-names: Liao
+    affiliation: "Division of Geological and Planetary Sciences, California Institute of Technology"
+  - given-names: Yaowei
+    family-names: Li
+    affiliation: "Division of Geological and Planetary Sciences, California Institute of Technology"
+  - given-names: Paul O.
+    family-names: Wennberg
+    affiliation: "Division of Geological and Planetary Sciences, California Institute of Technology"
+repository-code: "https://github.com/cflsepyt/hormuz-shipping-emissions"
+keywords:
+  - Strait of Hormuz
+  - Persian Gulf
+  - shipping emissions
+  - TROPOMI
+  - OMI
+  - SO2
+  - NO2
+  - GEOS-Chem
