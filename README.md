@@ -130,6 +130,10 @@ conda activate hormuz-shipping
 
 Scripts can be run from any working directory; all paths come from `config.py`.
 
+## License
+
+MIT; see `LICENSE`.
+
 ## Contact
 
 Jiani Yang (yjn@caltech.edu) and Paul O. Wennberg (wennberg@caltech.edu).

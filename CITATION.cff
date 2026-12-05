@@ -3,6 +3,7 @@ message: "If you use this code, please cite it as below."
 type: software
 title: "Code for: The impact of the Iranian-US war on atmospheric composition over the Persian Gulf"
 version: "1.0.1"
+license: MIT
 abstract: >-
   Analysis and plotting code for the main-text figure and the supplementary
   figures and tables of "The impact of the Iranian-US war on atmospheric
