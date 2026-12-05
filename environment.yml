@@ -1,0 +1,14 @@
+name: hormuz-shipping
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.1
+  - pandas=2.2
+  - xarray=2025.1
+  - netcdf4=1.7
+  - scipy=1.15
+  - matplotlib=3.10
+  - cartopy=0.24
+  - geopandas=1.0
+  - shapely=2.0
